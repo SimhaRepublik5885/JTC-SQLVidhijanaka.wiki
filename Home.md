@@ -1,1 +1,1 @@
-Welcome to the JTC-SQLVidhijanaka wiki!
+SQL - Structured Query Language
