@@ -11,3 +11,9 @@ ALTER TABLE | Modifies a table
 DROP TABLE | Deletes a table
 CREATE INDEX | Creates an index (search key)
 DROP INDEX | Deletes an index
+
+**Order of Sequence**:
+SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT/OFFSET.
+
+**Order of Execution**:
+FROM (or JOIN), WHERE, GROUP BY, HAVING, SELECT, (DISTINCT), ORDER BY, LIMIT/OFFSET.
