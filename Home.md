@@ -1,5 +1,13 @@
 SQL - Structured Query Language
 
+Free SQL:
+| PLATFORM | LINK |
+|-----|-----|
+Web Browser | https://sqliteonline.com/
+Web Browser | https://www.db-fiddle.com/
+Cloud | https://supabase.com/
+OS | https://sqlitebrowser.org/
+
 ## INTRO
 DB (Database) is a tool to electronically organize & manage info (like images, videos, files, etc.), enable efficient storage, retrieval & manipulation of data for different purposes. 
 DBMS (Database Management System) is a software app that provides users with the tools to create, manage & access data stored in a DB. Example... MySQL, Oracle, etc.
