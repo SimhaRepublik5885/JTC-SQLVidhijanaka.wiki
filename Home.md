@@ -3,7 +3,7 @@ SQL - Structured Query Language
 Free SQL:
 | PLATFORM | LINK |
 |-----|-----|
-Web Browser | https://sqliteonline.com/
+Web Browser | <a href="https://sqliteonline.com/" target="_blank"></a>
 Web Browser | https://www.db-fiddle.com/
 Cloud | https://supabase.com/
 OS | https://sqlitebrowser.org/
