@@ -1,10 +1,6 @@
-### 📘 Wiki Links
+### ☁️ Live Weather
 
-- [🏠 Home](Home)
-- [📂 Introduction](INTRO)
-- [🧠 SQL Basics](SQL)
-- [🗃️ RDBMS Concepts](RDBMS)
-- [🛠️ SQL Commands](SQL-Commands)
+<iframe src="https://forecast7.com/en/24d4654d37/abu-dhabi/" width="100%" height="200" frameborder="0" scrolling="no"></iframe>
 
 ---
 
