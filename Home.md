@@ -8,7 +8,7 @@ Web Browser | https://www.db-fiddle.com/
 Cloud | https://supabase.com/
 OS | https://sqlitebrowser.org/
 
-##INTRO
+##INTRO##
 DB (Database) is a tool to electronically organize & manage info (like images, videos, files, etc.), enable efficient storage, retrieval & manipulation of data for different purposes. 
 DBMS (Database Management System) is a software app that provides users with the tools to create, manage & access data stored in a DB. Example... MySQL, Oracle, etc.
 DBS (Database System) is a broader term that refers to the entire system involved in storing & managing data. It includes the DBMS software, the actual DB & the hardware (like servers, storage, etc.) where the data resides.
