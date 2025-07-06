@@ -1,4 +1,4 @@
-### 📘 JTC SQL Vidhijanaka Wiki
+### 📘 Wiki Links
 
 - [🏠 Home](Home)
 - [📂 Introduction](INTRO)
@@ -8,4 +8,4 @@
 
 ---
 
-🔗 [Back to Repository](https://github.com/SimhaRepublik5885/JTC-SQLVidhijanaka)
+🔗 [Back to Repository](https://simharepublik5885.github.io/JTC-SQLVidhijanaka/)
