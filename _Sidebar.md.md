@@ -5,7 +5,6 @@
 - [🧠 SQL Basics](SQL)
 - [🗃️ RDBMS Concepts](RDBMS)
 - [🛠️ SQL Commands](SQL-Commands)
-- [🧩 Customize Sidebar](Add-a-custom-sidebar)
 
 ---
 
