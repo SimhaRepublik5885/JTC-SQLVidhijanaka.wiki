@@ -1,3 +1,8 @@
+<span style="font-family: 'Segoe UI', sans-serif; font-size: 16px; color: #333;">
+  SQL (Structured Query Language) is a standard language for accessing and manipulating databases.
+</span>
+
+
 SQL - Structured Query Language
 
 Free SQL:
