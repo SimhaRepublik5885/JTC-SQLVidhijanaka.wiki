@@ -1,7 +1,12 @@
-### 📘 Wiki Navigation
+### 📘 JTC SQL Vidhijanaka Wiki
 
-- [Home](Home)
-- [Intro to SQL](INTRO)
-- [RDBMS Concepts](RDBMS)
-- [SQL Commands](SQL-Commands)
-- [Custom Sidebar](Add-a-custom-sidebar)
+- [🏠 Home](Home)
+- [📂 Introduction](INTRO)
+- [🧠 SQL Basics](SQL)
+- [🗃️ RDBMS Concepts](RDBMS)
+- [🛠️ SQL Commands](SQL-Commands)
+- [🧩 Customize Sidebar](Add-a-custom-sidebar)
+
+---
+
+🔗 [Back to Repository](https://github.com/SimhaRepublik5885/JTC-SQLVidhijanaka)
