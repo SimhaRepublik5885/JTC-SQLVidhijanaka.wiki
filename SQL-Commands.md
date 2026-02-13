@@ -13,12 +13,14 @@ CREATE INDEX | Creates an index (search key)
 DROP INDEX | Deletes an index
 
 **Order of Sequence**:
+
 `SELECT`⎯`FROM`⎯`WHERE`⎯`GROUP BY`⎯`HAVING`⎯`ORDER BY`⎯`LIMIT/OFFSET`
 
 **Order of Execution**:
+
 `FROM (or JOIN)`➡`WHERE`➡`GROUP BY`➡`HAVING`➡`SELECT`➡`(DISTINCT)`➡`ORDER BY`➡`LIMIT/OFFSET`
 
-Why Order of Execution is Important in SQL?
+Why is the Order of Execution important?
 * Performance Optimization: The execution order ensures that operations like filtering and grouping occur before resource-intensive tasks such as sorting.
 * Data Reduction: Early filtering reduces the data set size for subsequent operations, improving efficiency.
 * Accurate Results: Incorrect execution order can lead to wrong outcomes.
