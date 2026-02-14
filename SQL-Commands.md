@@ -25,3 +25,5 @@ Why is the Order of Execution important?
 * Data Reduction: Early filtering reduces the data set size for subsequent operations, improving efficiency.
 * Accurate Results: Incorrect execution order can lead to wrong outcomes.
 * Debugging Ease: Understanding the sequence helps troubleshoot and fine-tune queries.
+
+SQL commands end with a semicolon (;). Also, text values must be inside single quotes (' '), while numbers do not need to be.
